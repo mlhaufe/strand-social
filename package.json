@@ -1,0 +1,42 @@
+{
+  "name": "strand-social",
+  "version": "0.1.0",
+  "description": "Local-first personal publishing platform — Git as canonical store, Markdown for content, pluggable adapters for publication and discovery",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "build:extension": "vite build --config vite.extension.config.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/ tests/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "local-first",
+    "activitypub",
+    "git",
+    "static-site-generator",
+    "browser-extension",
+    "markdown"
+  ],
+  "license": "AGPL-3.0-only",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/js-yaml": "^4.0.9",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.0.0",
+    "eslint": "^10.6.0",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.62.1",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "@noble/ed25519": "^3.1.0",
+    "gray-matter": "^4.0.3",
+    "isomorphic-git": "^1.38.6",
+    "js-yaml": "^5.2.1",
+    "markdown-it": "^14.3.0"
+  }
+}
